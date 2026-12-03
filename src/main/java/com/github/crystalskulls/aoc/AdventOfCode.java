@@ -121,6 +121,9 @@ public class AdventOfCode {
                     9, new com.github.crystalskulls.aoc._2025.day9.Day9(),
                     10, new com.github.crystalskulls.aoc._2025.day10.Day10(),
                     11, new com.github.crystalskulls.aoc._2025.day11.Day11()
+            ), 2026, Map.of(
+                    1, new com.github.crystalskulls.aoc._2026.day1.Day1(),
+                    2, new com.github.crystalskulls.aoc._2026.day2.Day2()
             )
     );
 
