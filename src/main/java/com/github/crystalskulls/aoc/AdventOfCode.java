@@ -123,7 +123,8 @@ public class AdventOfCode {
                     11, new com.github.crystalskulls.aoc._2025.day11.Day11()
             ), 2026, Map.of(
                     1, new com.github.crystalskulls.aoc._2026.day1.Day1(),
-                    2, new com.github.crystalskulls.aoc._2026.day2.Day2()
+                    2, new com.github.crystalskulls.aoc._2026.day2.Day2(),
+                    3, new com.github.crystalskulls.aoc._2026.day3.Day3()
             )
     );
 
